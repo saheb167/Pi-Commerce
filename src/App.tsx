@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { View } from './types';
 import Sidebar from './components/Sidebar';
 import Dashboard from './views/Dashboard';
-import PlaybookBuilder from './views/PlaybookBuilder';
+import CampaignBuilder from './views/CampaignBuilder';
 import AgentPanel from './views/AgentPanel';
 import SegmentsPage from './views/SegmentsPage';
 import ToolLibrary from './views/ToolLibrary';
@@ -15,8 +15,8 @@ export default function App() {
     switch (currentView) {
       case 'dashboard':
         return <Dashboard />;
-      case 'playbooks':
-        return <PlaybookBuilder />;
+      case 'campaigns':
+        return <CampaignBuilder />;
       case 'agents':
         return <AgentPanel />;
       case 'segments':
@@ -39,7 +39,7 @@ export default function App() {
             <div className="text-[14px] text-text-muted font-medium flex items-center gap-2">
               <span className="hover:text-text-main cursor-pointer transition-colors">Action Engine</span>
               <span className="text-gray-300">/</span>
-              <span className="text-text-main font-semibold capitalize">{currentView === 'playbooks' ? 'Playbook Builder' : currentView}</span>
+              <span className="text-text-main font-semibold capitalize">{currentView === 'campaigns' ? 'Campaigns' : currentView}</span>
             </div>
           </div>
 

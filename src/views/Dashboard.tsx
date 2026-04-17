@@ -121,7 +121,7 @@ export default function Dashboard() {
           <table className="w-full text-left text-[13px]">
             <thead>
               <tr className="bg-bg-primary">
-                <th className="px-6 py-3 font-semibold text-text-muted uppercase tracking-wider text-[11px]">Playbook Name</th>
+                <th className="px-6 py-3 font-semibold text-text-muted uppercase tracking-wider text-[11px]">Campaign Name</th>
                 <th className="px-6 py-3 font-semibold text-text-muted uppercase tracking-wider text-[11px]">Reach</th>
                 <th className="px-6 py-3 font-semibold text-text-muted uppercase tracking-wider text-[11px]">Primary Channel</th>
                 <th className="px-6 py-3 font-semibold text-text-muted uppercase tracking-wider text-[11px]">Conversion</th>

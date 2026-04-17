@@ -10,7 +10,7 @@ interface SidebarProps {
 export default function Sidebar({ currentView, onViewChange }: SidebarProps) {
   const navItems = [
     { id: 'dashboard', label: 'Dashboard', icon: LayoutDashboard },
-    { id: 'playbooks', label: 'Playbooks', icon: PlayCircle },
+    { id: 'campaigns', label: 'Campaigns', icon: PlayCircle },
     { id: 'segments', label: 'Segments', icon: Users },
     { id: 'agents', label: 'Voice AI', icon: Mic2 },
     { id: 'tool-library', label: 'Tool Library', icon: Database },

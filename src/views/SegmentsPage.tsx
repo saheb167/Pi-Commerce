@@ -147,7 +147,7 @@ export default function SegmentsPage() {
                             </td>
                             <td className="px-6 py-5 text-right">
                                <div className="flex items-center justify-end gap-1 opacity-0 group-hover:opacity-100 transition-all duration-200 translate-x-1 group-hover:translate-x-0">
-                                  <button title="Enroll in Playbook" className="p-2 text-text-muted hover:text-brand-blue hover:bg-brand-blue/5 rounded transition-all">
+                                  <button title="Enroll in Campaign" className="p-2 text-text-muted hover:text-brand-blue hover:bg-brand-blue/5 rounded transition-all">
                                      <UserPlus className="w-4 h-4" />
                                   </button>
                                   <button title="Redefine Rules" className="p-2 text-text-muted hover:text-text-main hover:bg-bg-primary rounded transition-all">

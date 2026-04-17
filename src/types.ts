@@ -1,4 +1,4 @@
-export type View = 'dashboard' | 'playbooks' | 'segments' | 'agents' | 'tool-library' | 'settings';
+export type View = 'dashboard' | 'campaigns' | 'segments' | 'agents' | 'tool-library' | 'settings';
 
 export interface Campaign {
   id: string;
